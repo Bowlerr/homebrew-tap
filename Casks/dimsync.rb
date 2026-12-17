@@ -1,6 +1,6 @@
 cask "dimsync" do
   version "1.0.0"
-  sha256 "52fde193a8017b22b4d52d19402e8a6824d90e5a9b1580b5075fc6fa1bb5cbde"
+  sha256 "1c323bb67d5571a6a70947bc921c59b909b457a260d99cbb02385e6dfca64ad1"
 
   url "https://github.com/Bowlerr/DimSync/releases/download/v#{version}/DimSync-#{version}.dmg"
   name "DimSync"
